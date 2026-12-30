@@ -4,8 +4,8 @@
   <p><strong>Windows Multimedia Player, Audio/Video Converter, Trimmer & Subtitle Utility</strong></p>
   <p>
     <a href="./README.ar.md">العربية</a> ·
-    <a href="https://software.insight-ye.com/software/insight-player">Official Product Page</a> ·
-    <a href="https://github.com/alarifi/Insight-Player/releases">GitHub Releases</a>
+    Official Product Page ·
+    GitHub Releases
   </p>
 </div>
 
@@ -31,7 +31,7 @@ Combines media playback with quick format conversion, clipping, and up to 200% a
 ## Direct Downloads & Integrity Verification
 | Edition | Download Link | File Size | SHA-256 Checksum |
 |---|---|---|---|
-| **Setup Installer** | [InsightPlayer_Setup_v2.0.exe](https://github.com/alarifi/Insight-Player/releases/download/v2.0/InsightPlayer_Setup_v2.0.exe) | 53.31 MB (55,900,402 bytes) | `3d9f42837641f06ef4e8699331abf546dda55d70d08d3716a016c739aca1e823` |
+| **Setup Installer** | InsightPlayer_Setup_v2.0.exe | 53.31 MB (55,900,402 bytes) | `3d9f42837641f06ef4e8699331abf546dda55d70d08d3716a016c739aca1e823` |
 
 > **Note:** SHA-256 verifies file integrity against corruption or tampering; it is **not** an Authenticode digital signature. Executables are currently unsigned.
 
@@ -57,5 +57,9 @@ Only the Setup Installer is published for v2.0.
 - **Privacy:** Local playback and conversion without user tracking.
 
 ## Support & Official Website
-- **Official Website:** [https://software.insight-ye.com/software/insight-player](https://software.insight-ye.com/software/insight-player)
-- **Issue Tracker:** [GitHub Issues](https://github.com/alarifi/Insight-Player/issues)
+- **Official Website:** 
+- **Issue Tracker:** GitHub Issues
+
+---
+
+<div align="center"><strong>If you find this project useful, please consider starring this repository and sharing your feedback!</strong></div>
